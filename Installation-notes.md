@@ -1,3 +1,3 @@
 # Rails in under 5 minutes
 
-https://rails.stellarouzi.com
+http://rails.stellarouzi.com
