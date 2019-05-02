@@ -1,7 +1,7 @@
 ## Ruby magic arrays & hashes
 Inspired by https://medium.com/@dallasbille/two-ways-of-finding-the-element-that-occurs-the-most-in-an-array-with-ruby-7fb484ea1a6d 
 
-### Try it out in `irb`
+### Try it out in `rails console`
 
 `pencils = ['red', 'orange', 'purple', 'pink', 'yellow', 'purple', 'red', 'black', 'silver', 'white', 'purple']`
 
