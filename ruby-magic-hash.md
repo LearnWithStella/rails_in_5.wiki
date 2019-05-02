@@ -9,6 +9,10 @@ Inspired by https://medium.com/@dallasbille/two-ways-of-finding-the-element-that
 colors = Hash.new(0)
 pencils.each { |pencil| colors[pencil] +=1 }
 ```
+```
+colors
+=> {"red"=>2, "orange"=>1, "purple"=>3, "pink"=>1, "yellow"=>1, "black"=>1, "silver"=>1, "white"=>1}
+```
 
 Oh but wait! They ain't ordered!
 
@@ -16,6 +20,7 @@ Oh but wait! They ain't ordered!
 
 ```
 colors.sort_by{ |color, count| count }
+=> [["orange", 1], ["pink", 1], ["yellow", 1], ["black", 1], ["silver", 1], ["white", 1], ["red", 2], ["purple", 3]]
 ```
 Shows the color that I have the most, and it also shows how many pencils of this color I have!
 
