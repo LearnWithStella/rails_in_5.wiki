@@ -17,7 +17,7 @@ colors.sort_by{ |color, count| count }
 ```
 Shows the color that I have the most, and it also shows how many pencils of this color I have!
 
-This will also show me the same information:
+This will also give me the same information:
 ```
 colors.max_by{ |color, count| count }
  => ["purple", 3]
