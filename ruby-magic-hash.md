@@ -9,12 +9,13 @@ pencils.each { |pencil| colors[pencil] +=1 }
 ```
 
 Oh but wait! They ain't ordered!
+
 ...too lazy to look for the color that occurs the most times!
 
 ```
 colors.sort_by{ |color, count| count }
 ```
-shows me the color that I have the most, and it also shows how many pencils of this color I have!
+Shows the color that I have the most, and it also shows how many pencils of this color I have!
 
 This will also show me the same information:
 ```
