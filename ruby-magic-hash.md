@@ -32,3 +32,4 @@ colors.max_by{ |color, count| count }
 
 ### … and more fun stuff 
 http://ruby.bastardsbook.com/chapters/enumerables/
+https://www.slideshare.net/lehoang1417/ruby-syntax-blanknilempty
