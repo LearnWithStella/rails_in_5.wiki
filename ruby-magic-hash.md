@@ -1,7 +1,7 @@
-## Ruby magic arrays & hashes
+# Ruby magic arrays & hashes
 Inspired by https://medium.com/@dallasbille/two-ways-of-finding-the-element-that-occurs-the-most-in-an-array-with-ruby-7fb484ea1a6d 
 
-### Try it out in `rails console`
+## Try it out in `rails console`
 
 `pencils = ['red', 'orange', 'purple', 'pink', 'yellow', 'purple', 'red', 'black', 'silver', 'white', 'purple']`
 
@@ -29,3 +29,6 @@ This will also give me the same information:
 colors.max_by{ |color, count| count }
  => ["purple", 3]
 ```
+
+### … and more fun stuff 
+http://ruby.bastardsbook.com/chapters/enumerables/
